@@ -10,6 +10,12 @@ HowlAlign allows developers to define an AI engineering workflow policy once (`h
 
 ---
 
+## Project planning
+
+The root `.howlproject` marker identifies HowlAlign's canonical project
+records in the Howl workspace. This repository keeps implementation,
+configuration examples, and operator documentation.
+
 ## Supported Providers
 
 1. **Claude Code** (Anthropic CLI)

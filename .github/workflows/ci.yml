@@ -16,6 +16,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Check canonical placement
+        run: |
+          test "$(cat .howlproject)" = "howlalign"
+          test ! -e ROADMAP.md
+
       - name: Set up Python ${{ matrix.python-version }}
         uses: actions/setup-python@v5
         with:
